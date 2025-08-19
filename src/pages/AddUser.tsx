@@ -65,8 +65,9 @@ const AddUserPage = () => {
           className="mt-13 space-y-4 bg-base-100 p-6 rounded shadow text-left"
         >
           <div>
-            <label className="block mb-1 font-medium text-left">Nome</label>
+            <label htmlFor="name" className="block mb-1 font-medium text-left">Nome</label>
             <input
+              id="name"
               type="text"
               className="input input-bordered w-full text-left"
               {...register("name", { required: "Nome é obrigatório", maxLength: 100 })}
@@ -75,8 +76,9 @@ const AddUserPage = () => {
           </div>
 
           <div>
-            <label className="block mb-1 font-medium text-left">Email</label>
+            <label htmlFor="email" className="block mb-1 font-medium text-left">Email</label>
             <input
+              id="email"
               type="email"
               className="input input-bordered w-full text-left"
               {...register("email", { required: "Email é obrigatório", maxLength: 100 })}
@@ -85,8 +87,9 @@ const AddUserPage = () => {
           </div>
 
           <div>
-            <label className="block mb-1 font-medium text-left">Rua</label>
+            <label htmlFor="street" className="block mb-1 font-medium text-left">Rua</label>
             <input
+              id="street"
               type="text"
               className="input input-bordered w-full text-left"
               {...register("street", { required: "Rua é obrigatória", maxLength: 100 })}
@@ -97,8 +100,9 @@ const AddUserPage = () => {
           <div className="flex gap-2">
               
             <div className="flex-1">
-              <label className="block mb-1 font-medium text-left">Número</label>
+              <label htmlFor="street_number" className="block mb-1 font-medium text-left">Número</label>
               <input
+                id="street_number"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("street_number", { maxLength: 25 })}
@@ -106,16 +110,18 @@ const AddUserPage = () => {
             </div>
             
             <div className="flex-2">
-              <label className="block mb-1 font-medium text-left">Bairro</label>
+              <label htmlFor="neighborhood" className="block mb-1 font-medium text-left">Bairro</label>
               <input
+                id="neighborhood"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("neighborhood", { maxLength: 100 })}
               />
             </div>
             <div className="flex-2">
-              <label className="block mb-1 font-medium text-left">Complemento</label>
+              <label htmlFor="neighborhood" className="block mb-1 font-medium text-left">Complemento</label>
               <input
+                id="neighborhood"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("complement", { maxLength: 100 })}
@@ -126,24 +132,27 @@ const AddUserPage = () => {
 
           <div className="flex gap-2">
             <div className="flex-2">
-              <label className="block mb-1 font-medium text-left">Cidade</label>
+              <label htmlFor="city" className="block mb-1 font-medium text-left">Cidade</label>
               <input
+                id="city"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("city", { required: "Cidade é obrigatória", maxLength: 100 })}
               />
             </div>
             <div className="flex-2">
-              <label className="block mb-1 font-medium text-left">Estado</label>
+              <label htmlFor="state" className="block mb-1 font-medium text-left">Estado</label>
               <input
+                id="state"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("state", { required: "Estado é obrigatório", maxLength: 100 })}
               />
             </div>
             <div className="flex-1">
-              <label className="block mb-1 font-medium text-left">CEP</label>
+              <label htmlFor="zip_code" className="block mb-1 font-medium text-left">CEP</label>
               <input
+                id="zip_code"
                 type="text"
                 className="input input-bordered w-full text-left"
                 {...register("zip_code", { required: "CEP é obrigatório", maxLength: 20 })}
@@ -153,8 +162,9 @@ const AddUserPage = () => {
 
 
           <div>
-            <label className="block mb-1 font-medium text-left">Status</label>
+            <label htmlFor="status" className="block mb-1 font-medium text-left">Status</label>
             <select
+              id="status"
               className="select select-bordered w-full text-left"
               {...register("status", { required: "Status é obrigatório" })}
             >

@@ -127,12 +127,14 @@ const UsersPage = () => {
                         <td className="px-4 py-2 align-middle flex justify-end gap-2">
                           <a
                             onClick={() => handleEdit(user)}
+                            aria-label={`edit-${user.id}`}
                             className="p-1 rounded hover:bg-base-300"
                           >
                             <PencilIcon className="h-5 w-5" />
                           </a>
                           <a
                             onClick={() => setToDelete(user)}
+                            aria-label={`delete-${user.id}`}
                             className="p-1 rounded hover:bg-red-300"
                           >
                             <TrashIcon className="h-5 w-5" />
@@ -152,6 +154,7 @@ const UsersPage = () => {
 
             <div className="flex justify-between items-center mt-4">
               <a
+                aria-label="prev-page"
                 onClick={usersResult?.meta?.page <= 1 ? () => {} : handlePrev}
                 className="p-2 rounded bg-base-300 hover:bg-base-400 disabled:opacity-50"
               >
@@ -159,6 +162,7 @@ const UsersPage = () => {
               </a>
               <span>Página {usersResult?.meta?.page} de {usersResult?.meta?.totalPages}</span>
               <a
+                aria-label="next-page"
                 onClick={usersResult?.meta?.page === usersResult?.meta?.totalPages ? () => {} : handleNext}
                 className="p-2 rounded bg-base-300 hover:bg-base-400 disabled:opacity-50"
               >
